@@ -46,6 +46,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Zupain](https://zupain.com/)** | Modern online shop builder focused on user-friendly design and quick setup. | Plans start at approximately ₹499 - ₹999/month (or ₹6,999/year). | No permanent free tier. Custom onboarding and store setup services. | Valuation: Early-stage / Revenue: <$1.2M/yr |
 | **[Catafy](https://catafy.com/)** | AI-enhanced platform for building and managing online stores with smart recommendations. | Paid plans start at approximately ₹499/month. | No permanent free tier. Offers a free trial with no credit card required. | Valuation: Early-stage / Revenue: <$600k/yr |
 | **[Yampi](https://yampi.com.br/)** | Brazilian e-commerce SaaS platform with a storefront, transparent checkout, marketing features, and integrations for payments, logistics, and ERP. | Paid plans start at R$ 47/month, plus a per-order fee. | **Permanent free plan** (Basic): no monthly fee, with a 2.5% fee per paid order. | Valuation: Private / Revenue: Unknown |
+| **[PlatformDTC](https://platformdtc.com/)** | Checkout-first ecommerce platform: sell from a checkout link without building a store, with an optional online store and a hosted MCP server for AI agents. | No monthly fee. 2.9% + $0.30 per card sale; signing up, checkout links and the online store are free. | No plan tiers: pay the per-sale fee only when you sell. | Private / not disclosed |
 
 ### Advanced & Specialized Platforms
 
